@@ -1,4 +1,4 @@
-# widget-policy
+# Widget besties policy
 
 **Privacy Policy**
 
